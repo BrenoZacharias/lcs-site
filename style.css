@@ -1,0 +1,56 @@
+body {
+    background-color: #00A0E3;
+    font-family: 'Bebas Neue';
+    color: white;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.menu {
+    display: flex;
+    align-items: center;
+    margin: 0px;
+}
+#navbar {
+    width: 100%;
+}
+#navbar ul{
+    text-align: center;
+    display: flex;
+    list-style: none;
+    font-size: 40px;
+    padding: 5px 10px;
+    justify-content: center;
+}
+#navbar li{
+    margin-right: 20px;
+}
+.conteudo {
+    text-align: center;
+}
+.card{
+    background-color: #193563;
+    padding: 15px;
+    border-radius: 2px;
+    margin: 10px auto;
+    max-width: 100px;
+    box-shadow: 4px 2px 2px black;
+}
+.secao {
+    max-width: 100%;
+}
+#catalogo {
+    display: flex;
+    flex-wrap: wrap;
+}
+.rodar { 
+    transform: rotate(90deg);
+}
+#sobre {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #193563;
+}
+#contatos {
+    height: 100vh;
+}
